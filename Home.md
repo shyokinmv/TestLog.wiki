@@ -1,1 +1,2 @@
-Welcome to the TestLog wiki!
+[RU](ru:home)
+home page
