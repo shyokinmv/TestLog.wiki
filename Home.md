@@ -1,3 +1,3 @@
-[RU](ru:home)
+[RU](ru_home)
 
 home page
